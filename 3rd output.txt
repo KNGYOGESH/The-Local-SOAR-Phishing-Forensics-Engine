@@ -1,0 +1,23 @@
+Python % export VTAPIKey="f73b75ecd1079449b2f8132b4dbf4837a92300b46972eee7cd68e11eef600175"             
+python main.py
+Test successful
+Engine Status: GREEN
+Test successful for 203.0.113.60
+Test successful for 198.51.100.81
+Test successful for 198.51.100.199
+Test successful for 203.0.113.8
+Test successful for 192.0.2.15
+Test successful for 192.0.2.98
+Test successful for 198.51.100.137
+Test successful for 192.0.2.210
+Test successful for 203.0.113.99
+Test successful for 198.51.100.115
+Test successful for 203.0.113.161
+Test successful for 198.51.100.25
+Test successful for 192.0.2.93
+Test successful for 192.0.2.153
+Test successful for 203.0.113.35
+Test successful for 192.0.2.37
+Test successful for 198.51.100.37
+Test successful for 198.51.100.70
+{'203.0.113.60': 0, '198.51.100.81': 0, '198.51.100.199': 0, '203.0.113.8': 0, '192.0.2.15': 0, '192.0.2.98': 0, '198.51.100.137': 0, '192.0.2.210': 0, '203.0.113.99': 0, '198.51.100.115': 0, '203.0.113.161': 0, '198.51.100.25': 0, '192.0.2.93': 0, '192.0.2.153': 0, '203.0.113.35': 0, '192.0.2.37': 0, '198.51.100.37': 0, '198.51.100.70': 0}
